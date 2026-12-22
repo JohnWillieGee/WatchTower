@@ -75,7 +75,7 @@ var TOUR_STEPS = [
   {
     id: 'fdr-layer',
     title: 'Fire Danger Ratings',
-    body: 'The Fire Danger layer overlays BOM district FDR polygons across the map. Colours match BOM\'s own scale:<br><br><span style="color:#4caf50">\u25a0</span> Moderate &nbsp; <span style="color:#ff6b00">\u25a0</span> High &nbsp; <span style="color:#e53935">\u25a0</span> Extreme &nbsp; <span style="color:#7b1fa2">\u25a0</span> Catastrophic<br><br><strong>Try it:</strong> click the <strong>Fire Danger</strong> button (spotlighted above) to toggle the layer on.',
+    body: 'The Fire Danger layer overlays BOM district FDR polygons across the map. Colours match BOM\'s own scale:<br><br><span style="color:#63BF30">\u25a0</span> Moderate &nbsp; <span style="color:#FEDD3A">\u25a0</span> High &nbsp; <span style="color:#F98403">\u25a0</span> Extreme &nbsp; <span style="color:#AE080A">\u25a0</span> Catastrophic<br><br><strong>Try it:</strong> click the <strong>Fire Danger</strong> button (spotlighted above) to toggle the layer on.',
     target: '#map-controls',
     position: 'bottom',
     panel: null,
@@ -156,7 +156,7 @@ var TOUR_STEPS = [
   {
     id: 'settings-presets',
     title: 'Operational Presets',
-    body: '<strong>Winter</strong> and <strong>Summer</strong> presets reconfigure WatchTower for the season in one click:<br><br>\u2744 <strong>Winter</strong> \u2014 broader proximity distances, Extreme FDR threshold, 48h incident window<br>\u2600 <strong>Summer</strong> \u2014 tighter distances, Very High FDR threshold, 24h window, higher alert floor<br><br>If you adjust any individual setting the preset label changes to <em>Custom</em>.<br><br><strong>Restore defaults</strong> resets everything and automatically applies the correct preset for the current time of year \u2014 Summer for October\u2013March, Winter for April\u2013September.',
+    body: '<strong>Winter</strong> and <strong>Summer</strong> presets reconfigure WatchTower for the season in one click:<br><br>\u2744 <strong>Winter</strong> \u2014 broader proximity distances, 48h incident window<br>\u2600 <strong>Summer</strong> \u2014 tighter distances, 24h window, higher alert floor<br><br>If you adjust any individual setting the preset label changes to <em>Custom</em>.<br><br><strong>Restore defaults</strong> resets everything and automatically applies the correct preset for the current time of year \u2014 Summer for October\u2013March, Winter for April\u2013September.',
     target: '.sp-preset-bar',
     position: 'right',
     panel: 'settings',
